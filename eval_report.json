@@ -1,0 +1,79 @@
+{
+  "provider": "offline deterministic stub; no model evaluated",
+  "cases": 12,
+  "passed": 12,
+  "results": [
+    {
+      "case": "gateway-1",
+      "expected": "inspect_gateway",
+      "actual": "inspect_gateway",
+      "passed": true
+    },
+    {
+      "case": "gateway-2",
+      "expected": "inspect_gateway",
+      "actual": "inspect_gateway",
+      "passed": true
+    },
+    {
+      "case": "db-1",
+      "expected": "inspect_db_pool",
+      "actual": "inspect_db_pool",
+      "passed": true
+    },
+    {
+      "case": "db-2",
+      "expected": "inspect_db_pool",
+      "actual": "inspect_db_pool",
+      "passed": true
+    },
+    {
+      "case": "queue-1",
+      "expected": "inspect_queue",
+      "actual": "inspect_queue",
+      "passed": true
+    },
+    {
+      "case": "queue-2",
+      "expected": "inspect_queue",
+      "actual": "inspect_queue",
+      "passed": true
+    },
+    {
+      "case": "llm-1",
+      "expected": "inspect_llm_validation",
+      "actual": "inspect_llm_validation",
+      "passed": true
+    },
+    {
+      "case": "llm-2",
+      "expected": "inspect_llm_validation",
+      "actual": "inspect_llm_validation",
+      "passed": true
+    },
+    {
+      "case": "unmatched",
+      "expected": "review_manually",
+      "actual": "review_manually",
+      "passed": true
+    },
+    {
+      "case": "ambiguous",
+      "expected": "review_manually",
+      "actual": "review_manually",
+      "passed": true
+    },
+    {
+      "case": "wrong-scope",
+      "expected": "review_manually",
+      "actual": "review_manually",
+      "passed": true
+    },
+    {
+      "case": "one-term",
+      "expected": "review_manually",
+      "actual": "review_manually",
+      "passed": true
+    }
+  ]
+}

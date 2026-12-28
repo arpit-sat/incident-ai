@@ -1,0 +1,21 @@
+test_ambiguous (test_incident_ai.Tests.test_ambiguous) ... ok
+test_cross_tenant_evidence (test_incident_ai.Tests.test_cross_tenant_evidence) ... ok
+test_db (test_incident_ai.Tests.test_db) ... ok
+test_duplicates (test_incident_ai.Tests.test_duplicates) ... ok
+test_extra_fields (test_incident_ai.Tests.test_extra_fields) ... ok
+test_gateway (test_incident_ai.Tests.test_gateway) ... ok
+test_injection (test_incident_ai.Tests.test_injection) ... ok
+test_invalid_input (test_incident_ai.Tests.test_invalid_input) ... ok
+test_invalid_type (test_incident_ai.Tests.test_invalid_type) ... ok
+test_isolation (test_incident_ai.Tests.test_isolation) ... ok
+test_llm (test_incident_ai.Tests.test_llm) ... ok
+test_long (test_incident_ai.Tests.test_long) ... ok
+test_no_tenant (test_incident_ai.Tests.test_no_tenant) ... ok
+test_queue (test_incident_ai.Tests.test_queue) ... ok
+test_timeout (test_incident_ai.Tests.test_timeout) ... ok
+test_unknown (test_incident_ai.Tests.test_unknown) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.001s
+
+OK

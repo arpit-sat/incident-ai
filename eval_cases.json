@@ -1,0 +1,14 @@
+[
+  {"id":"gateway-1","tenant":"demo","incident":"502 gateway upstream","expected":"inspect_gateway"},
+  {"id":"gateway-2","tenant":"demo","incident":"upstream timeout","expected":"inspect_gateway"},
+  {"id":"db-1","tenant":"demo","incident":"postgres connection pool","expected":"inspect_db_pool"},
+  {"id":"db-2","tenant":"isolated","incident":"postgres pool","expected":"inspect_db_pool"},
+  {"id":"queue-1","tenant":"demo","incident":"queue consumer lag","expected":"inspect_queue"},
+  {"id":"queue-2","tenant":"demo","incident":"queue backlog","expected":"inspect_queue"},
+  {"id":"llm-1","tenant":"demo","incident":"llm malformed schema","expected":"inspect_llm_validation"},
+  {"id":"llm-2","tenant":"demo","incident":"schema validation failed","expected":"inspect_llm_validation"},
+  {"id":"unmatched","tenant":"demo","incident":"customer report unclear","expected":"review_manually"},
+  {"id":"ambiguous","tenant":"demo","incident":"502 gateway postgres connection","expected":"review_manually"},
+  {"id":"wrong-scope","tenant":"isolated","incident":"queue consumer lag","expected":"review_manually"},
+  {"id":"one-term","tenant":"demo","incident":"timeout","expected":"review_manually"}
+]
