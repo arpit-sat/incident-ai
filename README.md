@@ -12,7 +12,7 @@ python -m unittest discover -s tests -v
 python evaluate.py
 ```
 
-The default offline provider is a deterministic test double, not an LLM. The optional OpenAI adapter requires a supported model, OPENAI_API_KEY and LLM_MODEL environment variables. Use only synthetic input with the live flag: `python incident_ai.py "llm schema validation failure" --live`. Live model calls were not run for this review. The model API may incur charges.
+The default offline provider is a deterministic test double, not an LLM. The optional OpenAI adapter requires a supported model, OPENAI_API_KEY and LLM_MODEL environment variables. Use only synthetic input with the live flag: `python incident_ai.py "llm schema validation failure" --live`. Live model calls have not been evaluated. The model API may incur charges.
 
 ## Architecture
 
@@ -30,7 +30,7 @@ No real incident data, employer code, customer data, or secrets are included. Th
 
 - 16 unit tests cover selection, ambiguity, isolate scope, out-of-scope citations, malformed outputs, injection-like action attempts and provider timeout.
 - 12 labeled synthetic cases compare expected and actual routing; offline results in eval_report.json. These are hand-written known cases, not independent quality data or live LLM accuracy.
-- CI workflow is prepared, not yet run on GitHub.
+- [GitHub Actions](https://github.com/arpit-sat/incident-ai/actions) runs the unit tests and offline evaluation on pushes and pull requests.
 
 ## Next milestones
 
